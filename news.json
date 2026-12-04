@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "items": []
+  "updatedAt": "2026-12-04T10:54:47.558Z",
+  "items": [
+    {
+      "id": "nmx8v911n",
+      "date": "2026-12-04T10:54:00.000Z",
+      "title": "test news",
+      "level": "info",
+      "summary": "test test",
+      "youtube": "E82ElWs7XW0",
+      "body": "τεστ "
+    }
+  ]
 }
