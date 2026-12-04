@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T10:54:47.558Z",
+  "updatedAt": "2026-12-04T11:49:26.123Z",
   "items": [
     {
       "id": "nmx8v911n",
@@ -9,7 +9,11 @@
       "level": "info",
       "summary": "test test",
       "youtube": "E82ElWs7XW0",
-      "body": "τεστ "
+      "body": "τεστ ",
+      "only": [
+        "0c46b2e8c7414098a8e0c1dcb6ebaa42",
+        "5600ad0f9499489c9633fad38a38da20"
+      ]
     }
   ]
 }
